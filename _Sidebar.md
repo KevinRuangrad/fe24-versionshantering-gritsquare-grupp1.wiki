@@ -1,1 +1,0 @@
-[funktion som visar en bekräftelse för användaren att meddelandet har skickats](Liibaan)
