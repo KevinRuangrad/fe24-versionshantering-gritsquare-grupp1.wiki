@@ -65,6 +65,8 @@ API som använts är Firebase REST API: https://console.firebase.google.com/proj
 
 **Marcel Cios** - Funktion som visar ett "message of the refresh" när sidan laddas om.
 
+**Marcel Cios** - Funktion räknar antal ord i message med limit.
+
 **Kevin Ruangrad** - Funktion som gör att meddelanden kan raderas.
 
 **Lareb Khalid** -
@@ -75,8 +77,10 @@ API som använts är Firebase REST API: https://console.firebase.google.com/proj
 
 **Gustav Vingren** - Funktion som visar "OMG IT'S YOUR BIRTHDAY" om birthday skrivs som innehåll i meddelandet.
 
+**Gustav Vingren** - Profanity filter.
+
 **Ida Lindkvist** - Funktion som gör att fyrverkerier skjuts på skärmen när ett meddelande läggs till. 
 
 **Linn Ahlrot** - Sökfunktion.
 
-**Alrik He** - Funktion som sorterar efter datum, alfabetisk och längd av meddelandet.
+**Alrik He** - Funktion som sorterar efter datum, alfabetisk ordning och längd av meddelandet.
