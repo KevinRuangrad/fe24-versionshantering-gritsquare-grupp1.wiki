@@ -78,3 +78,5 @@ API som använts är Firebase REST API: https://console.firebase.google.com/proj
 **Ida Lindkvist** - Funktion som gör att fyrverkerier skjuts på skärmen när ett meddelande läggs till. 
 
 **Linn Ahlrot** - Sökfunktion.
+
+**Alrik He** - Funktion som sorterar efter datum, alfabetisk och längd av meddelandet.
