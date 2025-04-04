@@ -2,6 +2,12 @@
 
 ## Gritsquare Grupp 1
 
+### Vår hemsida 
+https://fe24-vh-gritsquare-grupp1.netlify.app/
+
+***
+
+
 **Gritsquare** är en interaktiv webbsida som gör det möjligt för användare att skriva in sitt namn och meddelande som sedan visas på hemsidan genom att hämta data från firebase REST API. Genom att använda firebase kan vi som programmerare ta hand om och spara information som användarna knappar in, och sedan visa det i realtid.
 
 Wiki är skriven av Hampus Svensson. 
