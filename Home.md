@@ -70,8 +70,6 @@ API som använts är Firebase REST API: https://console.firebase.google.com/proj
 
 **Kevin Ruangrad** - Funktion som gör att meddelanden kan raderas.
 
-**Lareb Khalid** -
-
 **Gustav Vingren** - Funktion som gör att meddelandena skakar när ett meddelande läggs till eller när sidan laddas om.
 
 **Gustav Vingren** - Funktion som gör att meddelandena får en slumpmässig färg. 
