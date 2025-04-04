@@ -55,7 +55,8 @@ API som använts är Firebase REST API: https://console.firebase.google.com/proj
 ## Viktiga filer/mappar 
 * **index.html** - Startsidan.
 * **css/style.css** - Stil för applikationen, färger, positioner/layout.
-* **API.js** - Hämtar data från firebase. Funktioner som visar, lägger till, och raderar meddelanden. Funktioner som klasskamrater implementerat. 
+* **API.js** - Hämtar data från firebase. Funktioner som visar, lägger till, och raderar meddelanden. 
+* **main.js** - Mestadels av funktioner som klasskamrater implementerat. 
 
 
 ***
